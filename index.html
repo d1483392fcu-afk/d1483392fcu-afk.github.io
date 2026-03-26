@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>神秘星空占卜</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>✨ 神秘星空占卜 ✨</h1>
+            <p>閉上雙眼，在心中默念你的問題，然後點擊按鈕抽取今日運勢。</p>
+        </header>
+        
+        <main>
+            <div id="draw-section">
+                <div class="crystal-ball" id="crystal-ball">🔮</div>
+                <button id="draw-btn" class="action-btn">開始占卜</button>
+            </div>
+
+            <div id="result-section" class="hidden">
+                <h2 id="result-title">運勢類型</h2>
+                <div class="result-details">
+                    <p><strong>💼 工作：</strong><span id="result-work"></span></p>
+                    <p><strong>📚 學業：</strong><span id="result-study"></span></p>
+                    <p><strong>❤️ 愛情：</strong><span id="result-love"></span></p>
+                    <p><strong>💰 金錢：</strong><span id="result-money"></span></p>
+                </div>
+                <p id="result-desc" class="desc">簡短說明</p>
+                <p id="result-quote" class="quote">結語</p>
+                <button id="retry-btn" class="action-btn">再占卜一次</button>
+            </div>
+        </main>
+        
+        <footer>
+            <p>僅供娛樂，祝你有美好的一天！🌟</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
